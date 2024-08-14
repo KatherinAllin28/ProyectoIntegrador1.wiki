@@ -14,6 +14,7 @@ Y la estructura de nuestro Vision Board
 
 ![Vision board ](https://github.com/user-attachments/assets/c366de4e-815d-4993-8a0f-e1b1122539a5)
 
+Estas son las herramientas que tenemos contemplado utilizar por el momento y de acuerdo a la vision de nuestro proyecto en esta etapa
 
 
-
+![Tools](https://github.com/user-attachments/assets/811cfd3e-6c5d-46c5-b26c-47944eeabc29)
