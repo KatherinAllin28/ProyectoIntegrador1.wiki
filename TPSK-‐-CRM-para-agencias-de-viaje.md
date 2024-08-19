@@ -18,3 +18,6 @@ Estas son las herramientas que tenemos contemplado utilizar por el momento y de 
 
 
 ![Tools](https://github.com/user-attachments/assets/811cfd3e-6c5d-46c5-b26c-47944eeabc29)
+
+<img width="920" alt="Screenshot 2024-08-18 at 7 50 14 PM" src="https://github.com/user-attachments/assets/0ab145c5-e66d-4c8a-bd58-6924cffa680d">
+
