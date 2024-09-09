@@ -21,3 +21,7 @@ Estas son las herramientas que tenemos contemplado utilizar por el momento y de 
 
 <img width="920" alt="Screenshot 2024-08-18 at 7 50 14 PM" src="https://github.com/user-attachments/assets/0ab145c5-e66d-4c8a-bd58-6924cffa680d">
 
+A continuación se presenta el modelo de datos utilizado para el CRM de la agencia de viajes. Este diagrama muestra las relaciones entre los clientes, reservas, experiencias y demás entidades clave del sistema.
+
+![image](https://github.com/user-attachments/assets/f632d640-54dc-48f1-925d-1abb71d6db4f)
+
