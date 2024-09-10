@@ -30,3 +30,10 @@ The following is the data model used for the travel agency's CRM. This diagram s
 
 ![image](https://github.com/user-attachments/assets/f632d640-54dc-48f1-925d-1abb71d6db4f)
 
+
+Component diagram, we show how the main component interacts to each other 
+
+<img width="928" alt="Screenshot 2024-09-10 at 4 01 03 AM" src="https://github.com/user-attachments/assets/03d55884-7519-4498-84d9-6fb759119892">
+
+
+
