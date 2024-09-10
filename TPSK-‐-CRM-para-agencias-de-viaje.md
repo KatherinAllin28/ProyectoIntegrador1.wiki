@@ -1,27 +1,32 @@
-# TPSK - CRM para agencias de viaje
-## TPSK es proyecto consiste en crear una página web de CRM enfocada en agencias de viaje donde se podrán encontrar muchas opciones que ayuden a las personas a encontrar las mejores opciones para sus viajes y a las agencias que además de brindar un mejor servicio le ofrezca una experiencia inigualable al usuario para conseguir fidelizarlos
+# TPSK - CRM for travel agencies
+
+## TPSK is a project that consists of creating a CRM website focused on travel agencies where you can find many options to help people find the best options for their trips and agencies that in addition to providing a better service offers an unparalleled user experience to achieve user loyalty.
 
 
-A continuación se pueden observar 10 tareas que escogimos como prioridad o base del proyecto con sus respectivas puntuaciones en una escala que va del 1 al 10 e implementando el método de Story Points para categorizarlas
+Below are 10 tasks that we chose as a priority or basis for the project with their respective scores on a scale ranging from 1 to 10 and implementing the Story Points method to categorize them.
 
 ![tareas](https://github.com/user-attachments/assets/3b104298-670e-4122-a77e-022532e17e6b)
 
-Para elegir y priorizar nuestras 10 tareas base hicimos en primera instancia una lluvia de ideas en un tablero de Miro y a pesar de que escogimos las 10 que creíamos más importantes las demás también son necesarias para obtener el mínimo producto viable, por eso queremos que le echen un vistazo a nuestra lluvia de ideas y a todos los items que se plasman en ella
+To choose and prioritize our 10 basic tasks we first brainstormed on a Miro board and although we chose the 10 that we thought were most important, the others are also necessary to obtain the minimum viable product, so we want you to take a look at our brainstorming and all the items that are reflected in it.
 
 ![Miro](https://github.com/user-attachments/assets/a1efe604-5393-4eb2-bdbe-f423811cba9b)
 
-Y la estructura de nuestro Vision Board
+And our Vision Board structure
 
 ![Vision board ](https://github.com/user-attachments/assets/c366de4e-815d-4993-8a0f-e1b1122539a5)
 
-Estas son las herramientas que tenemos contemplado utilizar por el momento y de acuerdo a la vision de nuestro proyecto en esta etapa
+These are the tools that we plan to use for the moment and according to the vision of our project at this stage
 
 
 ![Tools](https://github.com/user-attachments/assets/811cfd3e-6c5d-46c5-b26c-47944eeabc29)
 
 <img width="920" alt="Screenshot 2024-08-18 at 7 50 14 PM" src="https://github.com/user-attachments/assets/0ab145c5-e66d-4c8a-bd58-6924cffa680d">
 
-A continuación se presenta el modelo de datos utilizado para el CRM de la agencia de viajes. Este diagrama muestra las relaciones entre los clientes, reservas, experiencias y demás entidades clave del sistema.
+In this deployment diagram we can see the physical modeling of the nodes that make up our project.
+
+![Diagrama de despliegue](https://github.com/user-attachments/assets/8a0243d5-36f8-42ef-9012-2f73d30d4582)
+
+The following is the data model used for the travel agency's CRM. This diagram shows the relationships between customers, reservations, experiences and other key entities in the system.
 
 ![image](https://github.com/user-attachments/assets/f632d640-54dc-48f1-925d-1abb71d6db4f)
 
