@@ -35,5 +35,6 @@ Component diagram, we show how the main component interacts to each other
 
 <img width="928" alt="Screenshot 2024-09-10 at 4 01 03 AM" src="https://github.com/user-attachments/assets/03d55884-7519-4498-84d9-6fb759119892">
 
-
+Experience guide for non tecnical user:
+https://docs.google.com/presentation/d/1t5_QAIsM352QC96NzK9u7UdxiFWZmfnJkZJP0BaraIU/edit?usp=sharing
 
